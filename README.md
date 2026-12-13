@@ -37,6 +37,232 @@ simulate every physical process. It means that the game world should follow
 consistent rules and that those rules should correspond as closely as
 practical to the state of objects, creatures, equipment, and the environment.
 
+## DarkAges
+
+**DarkAges** is a historical dark fantasy setting set in 990 AD, primarily
+in Great Britain, with strong Anglo-Saxon, Celtic, and Norse influences.
+
+It is implemented within the *Thief: The Dark Project* environment, using
+its Dark Engine object hierarchy, physics, AI, lighting, sound propagation,
+and environmental interaction systems as the technical foundation.
+
+The setting is heavily influenced by Robert E. Howard's *Tigers of the Sea*
+and the adventures of **Cormac Mac Art**, an Irish outlaw and swordsman,
+and **Wulfhere the Skull-Splitter**, a Danish Viking chieftain.
+
+Their adventures provide a reference for the atmosphere, characters,
+conflicts, and physical conditions of DarkAges. Small groups of warriors,
+sea voyages, coastal raids, tribal rivalries, forgotten peoples, and
+remnants of ancient civilizations are recurring elements of the setting.
+
+The world is based on the physical and material conditions of early medieval
+Britain. Travel is difficult, settlements are relatively isolated, equipment
+is valuable, and the natural environment presents a significant danger.
+
+A central theme of DarkAges is the exploration of ancient antediluvian
+ruins, cyclopean monuments, and extensive underground dungeon complexes.
+These structures are remnants of civilizations that existed long before
+the recorded history of Britain. Their original inhabitants, purpose,
+construction methods, and eventual disappearance remain largely unknown.
+
+Many of these structures lie beneath later settlements, fortifications,
+burial grounds, and religious buildings. Others are found in remote
+mountain regions, forests, isolated islands, and along inaccessible
+sections of the coast.
+
+Typical environments include:
+
+- coastal settlements and fishing villages;
+- fortified towns and wooden strongholds;
+- monasteries and churches;
+- forests, marshes, and mountainous terrain;
+- abandoned Roman forts, roads, and settlements;
+- prehistoric burial mounds and megalithic structures;
+- ancient antediluvian ruins and cyclopean monuments;
+- subterranean cities and abandoned underground temples;
+- extensive dungeon complexes, tunnels, and catacombs;
+- natural caverns and underground waterways.
+
+Dungeon exploration is particularly well suited to the Dark Engine.
+Limited visibility, darkness, sound propagation, restricted movement,
+physical obstacles, environmental hazards, and the availability of
+equipment all contribute directly to the simulation.
+
+The player should be able to explore these environments through
+observation, careful movement, navigation, and the practical use of
+available tools and equipment.
+
+## DarkFuture
+
+**DarkFuture** is a post-apocalyptic science fiction setting set in
+2990 AD, exactly 2,000 years after DarkAges.
+
+It is implemented within the *System Shock 2* environment, using its Dark
+Engine object hierarchy, physics, AI, electronic devices, computer systems,
+and environmental hazards as the technical foundation.
+
+Human civilization has survived a global nuclear catastrophe. Much of the
+Earth's surface is hostile to human life, and the last organized human
+colony on Earth exists within a large fortified settlement known simply
+as the City.
+
+The City forms the center of the setting. It is a largely self-contained
+industrial environment whose inhabitants depend on complex technological
+systems for their continued survival.
+
+Typical environments include:
+
+- densely populated residential districts;
+- industrial complexes and automated factories;
+- power stations and transportation systems;
+- underground infrastructure and maintenance tunnels;
+- research facilities and military installations;
+- abandoned cities and contaminated wastelands;
+- orbital stations and spacecraft.
+
+Technology is advanced but unevenly distributed. Much of it has been
+inherited from earlier generations. Machines, computer systems, and
+automated facilities may continue to operate long after their original
+purpose has been forgotten.
+
+The visual and technological character of DarkFuture is influenced by
+European science fiction comics, particularly *Yans* (*Hans*), and by
+computer games such as *Flashback*, *Beneath a Steel Sky*, *DreamWeb*,
+*System Shock*, and *System Shock 2*.
+
+The emphasis is on industrial environments, physical machinery, computer
+terminals, artificial intelligence, and the dependence of human
+civilization on increasingly difficult to maintain infrastructure.
+
+Both DarkAges and DarkFuture use the same underlying DarkRPG rules and
+DarkSim simulation model. The principal differences are the environments,
+available technology, equipment, creatures, and hazards encountered by the
+player.
+
+### Civilization Y
+
+Civilization Y, also known as **Yotta**, is the civilization in which
+DarkFuture takes place.
+
+In the twenty-first century, a nuclear world war destroyed most of human
+civilization. Nation-states disappeared, global communication networks
+collapsed, and much of the industrial and technological infrastructure of
+the old world was destroyed or abandoned.
+
+Small groups of survivors remained in underground shelters, isolated
+research facilities, mountain settlements, and self-contained technical
+colonies.
+
+Over the following centuries one of these settlements developed into the
+**City**, the last organized human colony on Earth.
+
+By 2990 AD the City represents the surviving technological and cultural
+continuity of human civilization. Its inhabitants depend on a complex
+system of power generation, environmental control, food production,
+automated manufacturing, transportation, and computer networks.
+
+Outside the City lie the cold zones, abandoned settlements, contaminated
+industrial regions, and the ruins of earlier civilizations. Human
+populations also exist beyond the administrative and technological control
+of the City.
+
+Much of the technology used by Civilization Y has been inherited from
+earlier generations. The ability to understand, maintain, repair, and
+reproduce existing systems is essential to the continued survival of the
+population.
+
+#### Dunix
+
+The universal operating system of Civilization Y is **Dunix**, a distant
+descendant of Unix, Linux, BSD, and operating systems developed during
+the centuries following the nuclear war.
+
+Dunix retains many of the fundamental design principles of traditional
+Unix systems:
+
+- small, specialized programs;
+- hierarchical file systems;
+- text-based interfaces;
+- standard input and output;
+- pipes and redirection;
+- processes and permissions;
+- local and remote terminals;
+- programmable shell environments.
+
+Graphical interfaces gradually became less important as reliability,
+maintainability, resource consumption, and compatibility with older
+equipment became increasingly significant.
+
+Text remains the primary interface between humans and computer systems.
+It can be stored, inspected, reproduced, and transmitted using relatively
+simple equipment, including equipment operating under degraded conditions.
+
+#### YANS
+
+The **Yotta Advanced Network System** (YANS) is the computer and
+communication infrastructure of Civilization Y.
+
+YANS connects the distributed computer systems responsible for the
+operation of the City and its associated facilities.
+
+These include:
+
+- power generation and distribution;
+- environmental control and life support;
+- industrial automation;
+- hydroponics and food production;
+- transportation;
+- medical facilities;
+- scientific research;
+- security and access control;
+- communication networks;
+- archives and information storage.
+
+Individual installations may continue to operate independently when
+disconnected from the main network. Older facilities may contain
+isolated computer systems, obsolete software, incomplete archives, or
+automated processes that have continued to run for centuries.
+
+#### dsh
+
+The standard command-line shell of Dunix is
+[dsh](https://github.com/akosela/dsh), or **darkshell**.
+
+Terminals are a common part of the physical environment of DarkFuture.
+They can be found in residential areas, maintenance corridors, industrial
+facilities, laboratories, medical stations, control rooms, and abandoned
+installations.
+
+The command line is the primary means of interacting with computer
+systems in Civilization Y.
+
+Typical operations include:
+
+- inspecting files and system logs;
+- examining running processes;
+- querying equipment status;
+- accessing technical documentation;
+- communicating with remote systems;
+- examining network connectivity;
+- controlling connected machinery;
+- managing automated systems.
+
+The dsh project provides a practical Unix-style shell environment and
+also serves as a reference implementation of the command interface
+used in DarkFuture.
+
+Within DarkSim, a terminal should provide access to the actual simulated
+state of the systems to which it is connected. A command that changes
+the state of a machine should have the same physical consequences as
+operating that machine through its local controls.
+
+Access to information and equipment should depend on connectivity,
+permissions, available power, and the operational state of the
+underlying systems.
+
+This provides a direct connection between the computer environment of
+Civilization Y and the simulation-first design of DarkSim.
+
 ## DarkRPG
 
 The technical rules behind DarkSim are based on **DarkRPG**, the compact
@@ -411,7 +637,9 @@ executables and NewDark builds. Documentation in this repository should
 therefore be treated as part of the framework itself: understanding the engine
 is necessary to modify it predictably.
 
-## Related project
+## Related projects
 
 - [DarkZIL](https://github.com/akosela/darkzil) - compact ZIL/Z-machine
   framework and the current public documentation of the DarkRPG rules.
+- [dsh](https://github.com/akosela/dsh) - Unix-style shell environment
+  and reference implementation of the command interface of Civilization Y.
