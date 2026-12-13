@@ -463,6 +463,9 @@ conflicts, and physical conditions of DarkAges. Small groups of warriors,
 sea voyages, coastal raids, tribal rivalries, forgotten peoples, and
 remnants of ancient civilizations are recurring elements of the setting.
 
+The film *Conan the Barbarian* also influences the visual style and
+atmosphere of DarkAges.
+
 The world is based on the physical and material conditions of early medieval
 Britain. Travel is difficult, settlements are relatively isolated, equipment
 is valuable, and the natural environment presents a significant danger.
@@ -537,6 +540,9 @@ The visual and technological character of DarkFuture is influenced by
 European science fiction comics, particularly *Yans* (*Hans*), and by
 computer games such as *Flashback*, *Beneath a Steel Sky*, *DreamWeb*,
 *System Shock*, and *System Shock 2*.
+
+The original *Alien* film trilogy also influences the visual style and
+atmosphere of DarkFuture.
 
 The emphasis is on industrial environments, physical machinery, computer
 terminals, artificial intelligence, and the dependence of human
