@@ -411,6 +411,40 @@ executables and NewDark builds. Documentation in this repository should
 therefore be treated as part of the framework itself: understanding the engine
 is necessary to modify it predictably.
 
+## Settings
+**DarkAges** and **DarkFuture** are two original settings developed by
+Andy Kosela to explore the application of DarkRPG across different
+historical periods, technological environments, and forms of interactive
+simulation.
+
+Both settings are intended to be explored through two complementary
+implementations of the same underlying rules:
+
+- **DarkZIL** - text-based simulation using ZIL and the Z-machine.
+- **DarkSim** - real-time 3D simulation using the Dark Engine.
+
+```text
+                     DarkRPG
+                        |
+             +----------+----------+
+             |                     |
+          DarkZIL                DarkSim
+             |                     |
+      +------+------+       +------+------+
+      |             |       |             |
+   DarkAges    DarkFuture  DarkAges    DarkFuture
+    990 AD      2990 AD     990 AD      2990 AD
+```
+
+Although separated by exactly 2,000 years, both settings share the same
+design philosophy, emphasizing exploration, survival, physical realism,
+limited resources, and the practical application of knowledge and
+equipment.
+
+The intention is to investigate how a common set of simulation rules can
+support two substantially different worlds while remaining consistent
+across text-based and real-time 3D environments.
+
 ## DarkAges
 
 **DarkAges** is a historical dark fantasy setting set in 990 AD, primarily
