@@ -683,3 +683,82 @@ Civilization Y and the simulation-first design of DarkSim.
   framework and the current public documentation of the DarkRPG rules.
 - [dsh](https://github.com/akosela/dsh) - Unix-style shell environment
   and reference implementation of the command interface of Civilization Y.
+
+## Reading, watching, and playing material
+
+To familiarize yourself with the settings of DarkAges and DarkFuture,
+their atmosphere, visual character, historical and technological
+background, and the ideas behind their implementation in DarkSim,
+the following books, comic books, films, television series, and
+computer games are recommended.
+
+### DarkAges
+
+#### Books and comic books
+
+- *Tigers of the Sea* — Howard (1974)
+- *Conan the Barbarian* — Howard (1932–1936)
+- *Thorgal* — Van Hamme, Rosiński (1980–1989)
+- *The Great Power of the Chninkel* — Van Hamme, Rosiński (1988)
+- *The Hobbit* — Tolkien (1937)
+- *The Lord of the Rings* — Tolkien (1954–1955)
+
+#### Films and television series
+
+- *Conan the Barbarian* — Milius (1982)
+- *Robin of Sherwood* — Carpenter (1984–1986)
+- *The Name of the Rose* — Annaud (1986)
+
+#### Computer games
+
+- *Defender of the Crown* — Jacob (1986)
+- *Iron Lord* — Jacot, Mama (1989)
+- *Rings of Medusa* — Bubeck (1989)
+- *Indiana Jones and the Last Crusade: The Graphic Adventure* — Gilbert, Falstein, Moriarty (1989)
+- *Cadaver* — Montgomery, Wilcock (1990)
+- *Elvira: Mistress of the Dark* — Woodroffe, Wadhams (1990)
+- *The Secret of Monkey Island* — Gilbert, Grossman, Schafer (1990)
+- *Conquests of the Longbow: The Legend of Robin Hood* — Marx (1991)
+- *Eye of the Beholder* — Gorrow, Laramore, Mudra, Bostic (1991)
+- *Indiana Jones and the Fate of Atlantis* — Barwood, Falstein (1992)
+- *Vikings: Fields of Conquest* — Vodnik (1992)
+- *Castles II: Siege & Conquest* — DeNardo, Fisher, Garrabrant (1992)
+- *Lords of the Realm* — Lester (1994)
+- *Warcraft: Orcs & Humans* — Blizzard Entertainment (1994)
+- *Thief: The Dark Project* — Stellmach, Levine, LoPiccolo (1998)
+
+### DarkFuture
+
+#### Books and comic books
+
+- *Hans* (*Yans*) — Duchâteau, Rosiński (1983–1988)
+- *The Long Tomorrow* — O'Bannon, Moebius (1976)
+- *The City and the Stars* — Clarke (1956)
+- *The Invincible* — Lem (1964)
+- *Robot* — Wiśniewski-Snerg (1973)
+- *The Penultimate Truth* — Dick (1964)
+
+#### Films
+
+- *Alien* — Scott (1979)
+- *Aliens* — Cameron (1986)
+- *Alien³* — Fincher (1992)
+- *Mad Max 2: The Road Warrior* — Miller (1981)
+- *THX 1138* — Lucas (1971), original theatrical version
+- *Star Wars* — Lucas (1977), original theatrical version
+
+#### Computer games
+
+- *Beneath a Steel Sky* — Cecil, Gibbons (1994)
+- *DreamWeb* — Dodwell, Dew (1994)
+- *Flashback: The Quest for Identity* — Cuisset (1992)
+- *System Shock* — Church, Grossman (1994)
+- *System Shock 2* — Levine, Chey (1999)
+- *Future Wars: Time Travellers* — Cuisset (1989)
+- *Dune* — Herbulot, Bouchon (1992)
+- *Dune II: The Building of a Dynasty* — Sperry, Bostic (1992)
+- *Reunion* — Gyarmati, Fehér (1994)
+- *Fragile Allegiance* — Metallis, Medhurst, Mills, Hartshorn, Blake (1996)
+- *Outpost 2: Divided Destiny* — Cook, McPheeters (1997)
+- *Star Wars: Rebellion* — Witte (1998)
+- *Sid Meier's Alpha Centauri* — Reynolds (1999)
