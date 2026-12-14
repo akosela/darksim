@@ -762,3 +762,4 @@ computer games are recommended.
 - *Outpost 2: Divided Destiny* — Cook, McPheeters (1997)
 - *Star Wars: Rebellion* — Witte (1998)
 - *Sid Meier's Alpha Centauri* — Reynolds (1999)
+- *Deus Ex* — Spector, Smith (2000)
