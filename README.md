@@ -721,6 +721,7 @@ computer games are recommended.
 - *Conquests of the Longbow: The Legend of Robin Hood* — Marx (1991)
 - *Eye of the Beholder* — Gorrow, Laramore, Mudra, Bostic (1991)
 - *Indiana Jones and the Fate of Atlantis* — Barwood, Falstein (1992)
+- *Lure of the Temptress* — Cummins (1992)
 - *Vikings: Fields of Conquest* — Vodnik (1992)
 - *Castles II: Siege & Conquest* — DeNardo, Fisher, Garrabrant (1992)
 - *Lords of the Realm* — Lester (1994)
