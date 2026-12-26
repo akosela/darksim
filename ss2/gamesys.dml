@@ -139,3 +139,61 @@ TagBlock "DIFFPARAM"
 {
   "" 2
 }
+
+// creature archetypes
+ObjProp "monsters" "HitPoints" = 6
+ObjProp "monsters" "MAX_HP" = 6
+ObjProp "protocol droid" "HitPoints" = 6
+ObjProp "protocol droid" "MAX_HP" = 6
+ObjProp "maintenance" "HitPoints" = 8
+ObjProp "maintenance" "MAX_HP" = 8
+ObjProp "security" "HitPoints" = 12
+ObjProp "security" "MAX_HP" = 12
+ObjProp "assault" "HitPoints" = 16
+ObjProp "assault" "MAX_HP" = 16
+ObjProp "training droid" "HitPoints" = 6
+ObjProp "training droid" "MAX_HP" = 6
+ObjProp "rumbler" "HitPoints" = 16
+ObjProp "rumbler" "MAX_HP" = 16
+ObjProp "og-shotgun" "HitPoints" = 6
+ObjProp "og-shotgun" "MAX_HP" = 6
+ObjProp "og-pipe" "HitPoints" = 6
+ObjProp "og-pipe" "MAX_HP" = 6
+ObjProp "og-grenade" "HitPoints" = 6
+ObjProp "og-grenade" "MAX_HP" = 6
+ObjProp "blue monkey" "HitPoints" = 3
+ObjProp "blue monkey" "MAX_HP" = 3
+ObjProp "red monkey" "HitPoints" = 3
+ObjProp "red monkey" "MAX_HP" = 3
+ObjProp "swarm" "HitPoints" = 6
+ObjProp "swarm" "MAX_HP" = 6
+ObjProp "grub" "HitPoints" = 1
+ObjProp "grub" "MAX_HP" = 1
+ObjProp "overlord brain" "HitPoints" = 3
+ObjProp "overlord brain" "MAX_HP" = 3
+ObjProp "overlord" "HitPoints" = 10
+ObjProp "overlord" "MAX_HP" = 10
+ObjProp "greater over." "HitPoints" = 14
+ObjProp "greater over." "MAX_HP" = 14
+ObjProp "arachnightmare" "HitPoints" = 6
+ObjProp "arachnightmare" "MAX_HP" = 6
+ObjProp "invisible arachnid" "HitPoints" = 6
+ObjProp "invisible arachnid" "MAX_HP" = 6
+ObjProp "security camera" "HitPoints" = 2
+ObjProp "security camera" "MAX_HP" = 2
+ObjProp "blast turret" "HitPoints" = 8
+ObjProp "blast turret" "MAX_HP" = 8
+ObjProp "laser turret" "HitPoints" = 8
+ObjProp "laser turret" "MAX_HP" = 8
+ObjProp "slug turret" "HitPoints" = 8
+ObjProp "slug turret" "MAX_HP" = 8
+ObjProp "rick turret" "HitPoints" = 8
+ObjProp "rick turret" "MAX_HP" = 8
+ObjProp "midwife" "HitPoints" = 8
+ObjProp "midwife" "MAX_HP" = 8
+ObjProp "red assassin" "HitPoints" = 7
+ObjProp "red assassin" "MAX_HP" = 7
+ObjProp "shodan" "HitPoints" = 10
+ObjProp "shodan" "MAX_HP" = 10
+ObjProp "shodan head" "HitPoints" = 14
+ObjProp "shodan head" "MAX_HP" = 14
