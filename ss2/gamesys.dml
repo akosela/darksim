@@ -196,8 +196,8 @@ ObjProp "greater over." "HitPoints" = 14
 ObjProp "greater over." "MAX_HP" = 14
 ObjProp "arachnightmare" "HitPoints" = 4
 ObjProp "arachnightmare" "MAX_HP" = 4
-ObjProp "invisible arachnid" "HitPoints" = 4
-ObjProp "invisible arachnid" "MAX_HP" = 4
+ObjProp "Invisibile Arachnid" "HitPoints" = 4
+ObjProp "Invisibile Arachnid" "MAX_HP" = 4
 ObjProp "security camera" "HitPoints" = 2
 ObjProp "security camera" "MAX_HP" = 2
 ObjProp "blast turret" "HitPoints" = 8
@@ -216,3 +216,45 @@ ObjProp "shodan" "HitPoints" = 10
 ObjProp "shodan" "MAX_HP" = 10
 ObjProp "shodan head" "HitPoints" = 14
 ObjProp "shodan head" "MAX_HP" = 14
+
+// Log damage without replacing existing object scripts.
+CreateArch "Misc Metaprops" "DarkSimDamageReporter"
+{
+  +ObjProp "Scripts"
+  {
+    "Script 0" "DarkSimDamage"
+    "Don't Inherit" false
+  }
+}
+
+// MetaProp skips objects that already inherit the reporter.
+MetaProp "The Player" "DarkSimDamageReporter"
+MetaProp "monsters" "DarkSimDamageReporter"
+MetaProp "protocol droid" "DarkSimDamageReporter"
+MetaProp "maintenance" "DarkSimDamageReporter"
+MetaProp "security" "DarkSimDamageReporter"
+MetaProp "assault" "DarkSimDamageReporter"
+MetaProp "training droid" "DarkSimDamageReporter"
+MetaProp "rumbler" "DarkSimDamageReporter"
+MetaProp "og-shotgun" "DarkSimDamageReporter"
+MetaProp "og-pipe" "DarkSimDamageReporter"
+MetaProp "og-grenade" "DarkSimDamageReporter"
+MetaProp "blue monkey" "DarkSimDamageReporter"
+MetaProp "red monkey" "DarkSimDamageReporter"
+MetaProp "swarm" "DarkSimDamageReporter"
+MetaProp "grub" "DarkSimDamageReporter"
+MetaProp "overlord brain" "DarkSimDamageReporter"
+MetaProp "overlord" "DarkSimDamageReporter"
+MetaProp "greater over." "DarkSimDamageReporter"
+MetaProp "arachnightmare" "DarkSimDamageReporter"
+// Spelling in shock2.gam
+MetaProp "Invisibile Arachnid" "DarkSimDamageReporter"
+MetaProp "security camera" "DarkSimDamageReporter"
+MetaProp "blast turret" "DarkSimDamageReporter"
+MetaProp "laser turret" "DarkSimDamageReporter"
+MetaProp "slug turret" "DarkSimDamageReporter"
+MetaProp "rick turret" "DarkSimDamageReporter"
+MetaProp "midwife" "DarkSimDamageReporter"
+MetaProp "red assassin" "DarkSimDamageReporter"
+MetaProp "shodan" "DarkSimDamageReporter"
+MetaProp "shodan head" "DarkSimDamageReporter"
