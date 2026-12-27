@@ -14,23 +14,23 @@ ObjProp -3996 "MAX_HP" = 6
 // Disable the backstab damage bonus.
 TagBlock "DARKCOMBAT"
 {
-    "backstab bonus" 0
+  "backstab bonus" 0
 }
 
 +ObjProp -2547 "FrobInfo"
 {
-    "World Action" Move
-    "Inv Action" 0
+  "World Action" Move
+  "Inv Action" 0
 }
 
 // disable health potions
 ObjProp -521 "Scripts"
 {
-    "Script 0" "EatFood"
-    "Script 1" ""
-    "Script 2" ""
-    "Script 3" ""
-    "Don't Inherit" 1
+  "Script 0" "EatFood"
+  "Script 1" ""
+  "Script 2" ""
+  "Script 3" ""
+  "Don't Inherit" 1
 }
 
 // creature archetypes
@@ -110,11 +110,11 @@ ObjProp "spider" "MAX_HP" = 4
 // Report damage without replacing existing player or creature scripts.
 CreateArch "MetaProperty" "DarkSimDamageReporter"
 {
-    +ObjProp "Scripts"
-    {
-        "Script 0" "DarkSimDamage"
-        "Don't Inherit" false
-    }
+  +ObjProp "Scripts"
+  {
+    "Script 0" "DarkSimDamage"
+    "Don't Inherit" false
+  }
 }
 
 MetaProp "Garrett" "DarkSimDamageReporter"
