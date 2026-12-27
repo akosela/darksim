@@ -780,6 +780,16 @@ The objective is to create an environment in which survival depends on
 physical capabilities, equipment, knowledge of the environment, resource
 management, and the decisions made by the player.
 
+DarkSim can be used to play the original *System Shock 2* campaign
+with the modified character attributes, combat mechanics, and progression
+rules described below.
+
+The long-term objective is to use DarkSim as a development platform for
+depicting the world of DarkFuture through original maps and campaigns
+set in the year 2990 AD. These will explore the City, Civilization Y,
+the surviving technological infrastructure of humanity, and the
+territories beyond the City.
+
 ### Character attributes
 
 The original *System Shock 2* character model uses five primary
