@@ -1236,9 +1236,10 @@ structural integrity.
 | Grub | 1 |
 | Security Camera | 2 |
 | Monkey | 3 |
+| Arachnid | 4 |
+| Invisible Arachnid | 4 |
 | Human | 6 |
 | Hybrid | 6 |
-| Arachnid | 6 |
 | Protocol Droid | 6 |
 | Cyborg Assassin | 7 |
 | Cyborg Midwife | 8 |
