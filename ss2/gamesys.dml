@@ -17,6 +17,25 @@ TagBlock "DIFFPARAM"
 	"HP per END: Multi" 1
 }
 
+// Disable weapon skill damage bonuses.
+TagBlock "SKILLPARAM"
+{
+	"Weapon Skill/Damage" 0.0
+}
+
+// Disable strength-based melee damage adjustments.
+TagBlock "MELEESTR"
+{
+	"Melee Adj Strength 1" 0
+	"Melee Adj Strength 2" 0
+	"Melee Adj Strength 3" 0
+	"Melee Adj Strength 4" 0
+	"Melee Adj Strength 5" 0
+	"Melee Adj Strength 6" 0
+	"Melee Adj Strength 7" 0
+	"Melee Adj Strength 8" 0
+}
+
 // Fixed base statistics.
 +ObjProp "The Player" "BaseStatsDesc"
 {
