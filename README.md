@@ -765,6 +765,348 @@ computer games are recommended.
 - *Sid Meier's Alpha Centauri* — Reynolds (1999)
 - *Deus Ex* — Spector, Smith (2000)
 
+## Thief: The Dark Project
+
+*Thief: The Dark Project* provides the primary development environment
+for the DarkAges implementation of DarkSim.
+
+The original game combines a real-time simulation of a three-dimensional
+environment with a sophisticated model of light, sound, physical
+interaction, and AI perception. Its emphasis on stealth, exploration,
+observation, and the practical use of equipment makes it particularly
+well suited to the DarkRPG rules.
+
+DarkSim preserves these simulation capabilities while introducing a
+consistent model of character attributes, health, weapons, armor, and
+physical damage.
+
+DarkSim can be used to play the original *Thief: The Dark Project*
+campaign with the modified character attributes, combat mechanics, and
+health rules described below.
+
+The long-term objective is to use DarkSim as a development platform for
+depicting the world of DarkAges through original maps and campaigns
+set in the year 990 AD. These will explore early medieval Britain,
+its settlements, fortifications, forests, mountains, isolated islands,
+ancient antediluvian ruins, cyclopean monuments, and extensive underground
+dungeon complexes.
+
+### Character attributes
+
+The original *Thief: The Dark Project* character model does not expose
+a conventional RPG attribute system.
+
+Many of the capabilities represented by DarkRPG attributes are already
+expressed through the physical simulation and the actions performed
+directly by the player.
+
+DarkSim uses the following DarkRPG baseline for an ordinary human.
+
+| Attribute | Symbol | Value |
+|---|---|---:|
+| Strength | S | 0 |
+| Dexterity | D | 0 |
+| Knowledge | K | 0 |
+| Weapon Skill | W | 0 |
+
+These values represent the reference character model. Individual
+scenarios may define different attributes for particular characters.
+
+The relationship between Strength and health follows the standard
+DarkRPG formula.
+
+```text
+HP = 6 + S
+```
+
+With the default Strength value of 0, the player begins with 6 HP.
+
+Player health is defined independently of the selected difficulty level.
+
+| Difficulty | HP |
+|---|---:|
+| Normal | 6 |
+| Hard | 6 |
+| Expert | 6 |
+
+### Weapon skills
+
+Weapon proficiency is primarily expressed through player execution.
+
+The effectiveness of a sword depends on distance, timing, positioning,
+attack direction, and the defensive actions of the opponent.
+
+The effectiveness of a bow depends on the draw strength, projectile
+trajectory, distance, visibility, movement of the target, and the
+accuracy of the player.
+
+DarkRPG Weapon Skill remains available for situations where additional
+character-side adjudication is required.
+
+The player does not need to purchase weapon proficiency levels to use
+available weapons.
+
+### Technical skills
+
+Many of the technical capabilities relevant to DarkAges are already
+represented directly by the Dark Engine.
+
+These include:
+
+- lockpicking;
+- climbing;
+- swimming;
+- navigation;
+- operating mechanical devices;
+- manipulating physical objects;
+- opening doors and containers;
+- using ropes and ladders;
+- identifying and avoiding traps;
+- extinguishing light sources;
+- reading books, maps, and inscriptions.
+
+The ability to perform these activities should depend on the availability
+of appropriate equipment, physical access, environmental conditions,
+and the knowledge possessed by the player.
+
+### Character progression
+
+The original *Thief: The Dark Project* already relies heavily on player
+experience and familiarity with the simulated environment.
+
+DarkSim retains this approach.
+
+Character attributes are intended to remain stable throughout the game.
+The player develops through exploration, acquired knowledge, improved
+equipment, and a better understanding of the physical environment and
+the behavior of other creatures.
+
+Weapons, armor, tools, food, and other resources are physical objects
+that must be acquired, carried, protected, and used appropriately.
+
+The original health potion healing mechanism is disabled.
+
+Recovery from injuries is intended to follow consistent rules governing
+physical condition, medical treatment, and rest.
+
+### Health
+
+DarkSim applies the DarkRPG health model to the player, human characters,
+animals, and other creatures.
+
+Human health normally ranges from 4 to 8 HP, depending on Strength.
+
+| Strength | HP | Physical characteristics |
+|---:|---:|---|
+| -2 | 4 | Physically weak |
+| -1 | 5 | Below average |
+| 0 | 6 | Average |
+| +1 | 7 | Strong |
+| +2 | 8 | Exceptionally resilient |
+
+Nonhuman creatures receive health values appropriate to their physical
+size, biological resilience, and structural integrity.
+
+The following table summarizes the health values assigned to selected
+archetypes in the original game environment.
+
+| Entity | HP |
+|---|---:|
+| Servant | 5 |
+| Hermit | 5 |
+| Human | 6 |
+| Player | 6 |
+| Guard | 6 |
+| Bowman | 6 |
+| Actor | 6 |
+| Opera Guest | 6 |
+| Mage | 6 |
+| Spider | 6 |
+| Hammerite | 7 |
+| Sergeant | 7 |
+| Thief | 8 |
+| Burrick | 8 |
+| Crayman | 8 |
+| Undead | 12 |
+| Haunt | 12 |
+| Zombie | 12 |
+| Apparition | 12 |
+| Fire Shadow | 12 |
+| Apebeast | 12 |
+| Bugbeast | 12 |
+| Spiderbeast | 12 |
+| Craybeast | 12 |
+
+Individual missions may override the default archetype values where
+appropriate.
+
+Equipment carried by a character does not determine its health.
+An unarmored guard and a heavily armored guard of equal Strength have
+the same number of health points.
+
+Armor provides additional protection through the damage reduction model.
+
+### DarkRPG damage classes
+
+DarkAges uses the same six weapon damage classes as DarkFuture.
+
+Most personal weapons available in 990 AD belong to the first two
+damage classes. Higher classes remain available for siege weapons,
+explosive devices, large creatures, and environmental hazards.
+
+| Weapon class | Damage | Average damage | Weapon category |
+|---|---|---:|---|
+| I | `1d6` | 3.5 | One-handed melee weapons |
+| II | `2d6` | 7 | Two-handed melee weapons and powerful bows |
+| III | `3d6` | 10.5 | Heavy projectile weapons |
+| IV | `4d6` | 14 | Light siege weapons |
+| V | `5d6` | 17.5 | Heavy siege weapons and explosives |
+| VI | `6d6` | 21 | Massive destructive forces |
+
+The basic damage calculation follows the standard DarkRPG rules.
+
+```text
+raw damage   = weapon class × d6
+final damage = max(0, raw damage - AP)
+```
+
+Each die is rolled independently.
+
+A successful attack with a one-handed sword produces a `1d6` damage
+roll. A successful attack with a two-handed sword produces a `2d6`
+damage roll.
+
+The same rules apply to weapons used by the player and other characters.
+
+### Weapons
+
+The following tables define the target DarkRPG weapon classification
+for *Thief: The Dark Project* and the DarkAges environment.
+
+#### One-handed weapons
+
+| Weapon | Weapon class |
+|---|---|
+| Dagger | I |
+| Knife | I |
+| Short Sword | I |
+| Sword | I |
+| Axe | I |
+| Mace | I |
+| Club | I |
+| War Hammer | I |
+| Spear | I |
+
+#### Two-handed weapons
+
+| Weapon | Weapon class |
+|---|---|
+| Two-handed Sword | II |
+| Two-handed Axe | II |
+| Dane Axe | II |
+| Two-handed War Hammer | II |
+| Quarterstaff | II |
+| Two-handed Spear | II |
+| Polearm | II |
+
+#### Ranged weapons
+
+| Weapon | Weapon class |
+|---|---|
+| Throwing Knife | I |
+| Throwing Axe | I |
+| Sling | I |
+| Short Bow | I |
+| Longbow | II |
+| Crossbow | II |
+| Heavy Crossbow | III |
+
+#### Original Thief weapons and equipment
+
+| Weapon | Weapon class |
+|---|---|
+| Blackjack | I |
+| Sword | I |
+| Bow (broadhead arrow) | II |
+| Bow (fire arrow) | III |
+| Bow (water arrow) | — |
+| Bow (moss arrow) | — |
+| Bow (rope arrow) | — |
+| Bow (gas arrow) | — |
+| Bow (noisemaker arrow) | — |
+| Bow (holy water arrow) | II |
+| Flash Bomb | — |
+| Mine | V |
+| Gas Mine | — |
+
+The Blackjack is a Class I blunt weapon. Its effects are governed by
+the same physical damage rules as other blunt weapons.
+
+Unconsciousness is a possible consequence of physical injury.
+Its occurrence and duration may depend on the severity of the injury,
+the physical condition of the target, and the protection worn.
+
+An unconscious character may subsequently regain consciousness.
+Injuries sustained during the encounter remain part of the simulated
+physical state of the character.
+
+Specialized arrows and other equipment may produce effects independent
+of direct physical damage.
+
+The original equipment of *Thief: The Dark Project* remains available
+for the original campaign. Individual DarkAges scenarios can restrict
+the available equipment according to the historical and technological
+conditions of the setting.
+
+### Stealth and perception
+
+The Dark Engine provides a particularly sophisticated foundation for
+the simulation of stealth and perception.
+
+DarkSim retains the original relationships between:
+
+- light and visibility;
+- surface materials and movement noise;
+- sound propagation and distance;
+- movement speed and detection;
+- doors and sound obstruction;
+- AI awareness and environmental disturbances;
+- physical cover and lines of sight.
+
+A character moving slowly across a carpeted floor produces less noise
+than a character running across a metal floor. A character standing in
+a dark corridor is more difficult to detect than one standing directly
+beneath a light source.
+
+These relationships are fundamental to the DarkAges implementation
+of DarkSim.
+
+### Damage resolution
+
+The following rules describe the intended combat model.
+
+The weapon class determines the base damage of a successful hit.
+
+Additional rules govern the interaction between weapons, armor,
+creatures, and the environment.
+
+- One-handed melee weapons normally inflict `1d6` damage.
+- Two-handed melee weapons normally inflict `2d6` damage.
+- Projectile effectiveness depends on the weapon, ammunition, and distance.
+- Armor directly reduces incoming physical damage.
+- Shields provide protection through interception of incoming attacks.
+- Blunt, cutting, and piercing weapons interact differently with armor.
+- Fire damage depends on exposure and material properties.
+- Explosive damage decreases with distance from the point of detonation.
+- Equivalent weapons follow the same damage rules for the player and AI.
+
+The resulting combat model is intentionally dangerous. An ordinary
+human can be killed by a single successful sword strike or arrow hit.
+
+Avoiding detection, choosing favorable terrain, maintaining distance,
+using physical protection, and controlling the circumstances of an
+encounter are fundamental to survival.
+
 ## System Shock 2
 
 *System Shock 2* provides the primary development environment for the
