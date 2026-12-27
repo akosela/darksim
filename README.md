@@ -912,30 +912,31 @@ archetypes in the original game environment.
 
 | Entity | HP |
 |---|---:|
-| Servant | 5 |
+| Clockwork Eye | 3 |
+| Spider | 4 |
 | Hermit | 5 |
 | Human | 6 |
 | Player | 6 |
+| Servant | 6 |
 | Guard | 6 |
 | Bowman | 6 |
 | Actor | 6 |
 | Opera Guest | 6 |
 | Mage | 6 |
-| Spider | 6 |
+| Sergeant | 6 |
+| Thief | 6 |
+| Apparition | 6 |
 | Hammerite | 7 |
-| Sergeant | 7 |
-| Thief | 8 |
-| Burrick | 8 |
 | Crayman | 8 |
-| Undead | 12 |
-| Haunt | 12 |
+| Undead | 8 |
+| Fire Shadow | 8 |
+| Bugbeast | 8 |
+| Spiderbeast | 8 |
+| Burrick | 10 |
+| Haunt | 10 |
+| Apebeast | 10 |
+| Craybeast | 10 |
 | Zombie | 12 |
-| Apparition | 12 |
-| Fire Shadow | 12 |
-| Apebeast | 12 |
-| Bugbeast | 12 |
-| Spiderbeast | 12 |
-| Craybeast | 12 |
 
 Individual missions may override the default archetype values where
 appropriate.
