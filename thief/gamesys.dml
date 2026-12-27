@@ -106,3 +106,16 @@ ObjProp "crayman" "HitPoints" = 8
 ObjProp "crayman" "MAX_HP" = 8
 ObjProp "spider" "HitPoints" = 4
 ObjProp "spider" "MAX_HP" = 4
+
+// Report damage without replacing existing player or creature scripts.
+CreateArch "MetaProperty" "DarkSimDamageReporter"
+{
+    +ObjProp "Scripts"
+    {
+        "Script 0" "DarkSimDamage"
+        "Don't Inherit" false
+    }
+}
+
+MetaProp "Garrett" "DarkSimDamageReporter"
+MetaProp "Creature" "DarkSimDamageReporter"
