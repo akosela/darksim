@@ -3,37 +3,37 @@ DML1
 
 TagBlock "DIFFPARAM"
 {
-	"Base HP: Playtest" 5
-	"Base HP: Easy" 5
-	"Base HP: Normal" 5
-	"Base HP: Hard" 5
-	"Base HP: Imposs" 5
-	"Base HP: Multi" 5
-	"HP per END: Playtest" 1
-	"HP per END: Easy" 1
-	"HP per END: Normal" 1
-	"HP per END: Hard" 1
-	"HP per END: Imposs" 1
-	"HP per END: Multi" 1
+  "Base HP: Playtest" 5
+  "Base HP: Easy" 5
+  "Base HP: Normal" 5
+  "Base HP: Hard" 5
+  "Base HP: Imposs" 5
+  "Base HP: Multi" 5
+  "HP per END: Playtest" 1
+  "HP per END: Easy" 1
+  "HP per END: Normal" 1
+  "HP per END: Hard" 1
+  "HP per END: Imposs" 1
+  "HP per END: Multi" 1
 }
 
 // Disable weapon skill damage bonuses.
 TagBlock "SKILLPARAM"
 {
-	"Weapon Skill/Damage" 0.0
+  "Weapon Skill/Damage" 0.0
 }
 
 // Disable strength-based melee damage adjustments.
 TagBlock "MELEESTR"
 {
-	"Melee Adj Strength 1" 0
-	"Melee Adj Strength 2" 0
-	"Melee Adj Strength 3" 0
-	"Melee Adj Strength 4" 0
-	"Melee Adj Strength 5" 0
-	"Melee Adj Strength 6" 0
-	"Melee Adj Strength 7" 0
-	"Melee Adj Strength 8" 0
+  "Melee Adj Strength 1" 0
+  "Melee Adj Strength 2" 0
+  "Melee Adj Strength 3" 0
+  "Melee Adj Strength 4" 0
+  "Melee Adj Strength 5" 0
+  "Melee Adj Strength 6" 0
+  "Melee Adj Strength 7" 0
+  "Melee Adj Strength 8" 0
 }
 
 // Fixed base statistics.
