@@ -764,3 +764,250 @@ computer games are recommended.
 - *Star Wars: Rebellion* — Witte (1998)
 - *Sid Meier's Alpha Centauri* — Reynolds (1999)
 - *Deus Ex* — Spector, Smith (2000)
+
+## System Shock 2
+
+*System Shock 2* provides the primary development environment for the
+DarkFuture implementation of DarkSim.
+
+The original game combines a real-time simulation of a three-dimensional
+environment with a relatively extensive character-development system.
+DarkSim preserves the underlying simulation capabilities of the Dark
+Engine while simplifying the RPG mechanics according to the DarkRPG
+rules.
+
+The objective is to create an environment in which survival depends on
+physical capabilities, equipment, knowledge of the environment, resource
+management, and the decisions made by the player.
+
+### Character attributes
+
+The original *System Shock 2* character model uses five primary
+attributes. DarkSim initializes these attributes to fixed values.
+
+| Attribute | Symbol | Value |
+|---|---|---:|
+| Strength | STR | 1 |
+| Endurance | END | 1 |
+| Psionics | PSI | 1 |
+| Agility | AGI | 1 |
+| Cybernetic Affinity | CYB | 1 |
+
+These values provide a common physical baseline for the player.
+The original attribute system remains available internally because
+several Dark Engine subsystems depend on it.
+
+The relationship between Endurance and health is modified through the
+GameSys difficulty parameters.
+
+```text
+HP = 5 + END
+```
+
+With the default Endurance value of 1, the player begins with 6 HP,
+corresponding to an ordinary human in DarkRPG.
+
+The same health calculation is applied across all difficulty levels.
+
+### Weapon skills
+
+All weapon skills are initialized to their maximum values.
+
+| Weapon skill | Value |
+|---|---:|
+| Standard | 6 |
+| Energy | 6 |
+| Heavy | 6 |
+| Exotic | 6 |
+
+The player can use weapons without first purchasing proficiency levels.
+Weapon effectiveness should depend on the physical characteristics of
+the weapon, ammunition, target protection, distance, and player accuracy.
+
+Damage bonuses inherited from the original weapon skill system are
+intended to be removed or compensated for as part of the DarkRPG
+damage implementation.
+
+### Technical skills
+
+All technical skills are initialized to their maximum values.
+
+| Technical skill | Value |
+|---|---:|
+| Hacking | 6 |
+| Repair | 6 |
+| Modification | 6 |
+| Maintenance | 6 |
+| Research | 6 |
+
+Access to technical operations should depend primarily on the availability
+of appropriate equipment, resources, information, and access to the
+relevant system.
+
+### Character progression
+
+DarkSim removes the conventional character progression mechanisms
+associated with Cyber Modules and upgrade machines.
+
+The following objects are removed from the game environment:
+
+- Cyber Module pickups
+- Characteristic Upgrade Units
+- Technical Skill Upgrade Units
+- Weapon Skill Upgrade Units
+- Psionic Upgrade Units
+- O/S Upgrade Units
+- Psi Amps
+
+All learned psionic powers are cleared during character initialization.
+
+Base attribute requirements for weapons and armor are reduced to match
+the fixed character attributes.
+
+The player develops through exploration, acquired knowledge, improved
+equipment, and a better understanding of the simulated environment.
+Character attributes are intended to remain stable throughout the game.
+
+### Health
+
+DarkSim applies the DarkRPG health model to the player, creatures,
+robots, and other destructible entities.
+
+An ordinary human has 6 HP. An exceptionally resilient human has 8 HP.
+Nonhuman creatures and mechanical entities receive health values
+appropriate to their physical size, biological resilience, and
+structural integrity.
+
+| Entity | HP |
+|---|---:|
+| Grub | 1 |
+| Security Camera | 2 |
+| Monkey | 3 |
+| Human | 6 |
+| Hybrid | 6 |
+| Arachnid | 6 |
+| Protocol Droid | 6 |
+| Cyborg Assassin | 7 |
+| Cyborg Midwife | 8 |
+| Maintenance Bot | 8 |
+| Turret | 8 |
+| Security Bot | 12 |
+| Assault Bot | 16 |
+| Rumbler | 16 |
+
+Equipment carried by a creature does not determine its health.
+A Hybrid armed with a pipe has the same number of health points as
+a Hybrid armed with a shotgun.
+
+Armor and material resistance are intended to provide additional
+protection through the damage reduction model.
+
+### DarkRPG damage classes
+
+DarkRPG defines six basic weapon damage classes.
+
+Each class represents the destructive capability of a weapon through
+a corresponding number of six-sided dice.
+
+| Weapon class | Damage | Average damage | Weapon category |
+|---|---|---:|---|
+| I | `1d6` | 3.5 | One-handed melee weapons |
+| II | `2d6` | 7 | Two-handed melee weapons and pistols |
+| III | `3d6` | 10.5 | Rifles |
+| IV | `4d6` | 14 | Heavy personal weapons |
+| V | `5d6` | 17.5 | Explosives and anti-armor weapons |
+| VI | `6d6` | 21 | Heavy destructive weapons |
+
+The same classification applies across different technological periods.
+
+A one-handed sword in DarkAges and a wrench in DarkFuture are both
+Class I weapons. A contemporary 9 mm pistol and a laser pistol are
+Class II weapons. A conventional military rifle and a laser rifle
+are Class III weapons.
+
+Technological differences can be expressed through accuracy, range,
+rate of fire, ammunition capacity, energy consumption, armor penetration,
+and interaction with different materials.
+
+The basic damage calculation remains the same.
+
+```text
+raw damage   = weapon class × d6
+final damage = max(0, raw damage - AP)
+```
+
+Each die is rolled independently. A Class III weapon therefore produces
+a `3d6` damage distribution with a minimum of 3, a maximum of 18, and an
+average of 10.5.
+
+### Weapons
+
+The following tables define the target DarkRPG weapon classification
+for *System Shock 2*.
+
+#### Standard weapons
+
+| Weapon | Weapon class |
+|---|---|
+| Wrench | I |
+| Pistol | II |
+| Shotgun | IV |
+| Assault Rifle | III |
+
+#### Energy weapons
+
+| Weapon | Weapon class |
+|---|---|
+| Laser Pistol | II |
+| Laser Pistol (overcharge) | III |
+| Laser Rapier | II |
+| EMP Rifle | III |
+| EMP Rifle (overcharge) | IV |
+
+#### Heavy weapons
+
+| Weapon | Weapon class |
+|---|---|
+| Grenade Launcher (fragmentation) | V |
+| Grenade Launcher (proximity) | V |
+| Grenade Launcher (incendiary) | IV |
+| Grenade Launcher (EMP) | V |
+| Grenade Launcher (toxin) | III |
+| Stasis Field Generator | — |
+| Fusion Cannon | V |
+| Fusion Cannon (death mode) | VI |
+
+#### Exotic weapons
+
+| Weapon | Weapon class |
+|---|---|
+| Crystal Shard | I |
+| Viral Proliferator | III |
+| Annelid Launcher | IV |
+
+The Stasis Field Generator has no direct weapon damage class. Its
+purpose is to temporarily immobilize the target.
+
+### Damage resolution
+
+The weapon class determines the base damage of a successful hit.
+
+Additional rules govern the interaction between weapons, ammunition,
+armor, and the environment.
+
+- Automatic weapons resolve each projectile independently.
+- Shotgun damage is distributed across the pellets of a single discharge.
+- Explosive damage decreases with distance from the point of detonation.
+- Armor-piercing ammunition reduces the effective protection of armor.
+- Energy weapons interact with the thermal and electrical properties
+  of the target.
+- EMP weapons affect electronic and cybernetic systems.
+- Biological weapons primarily affect organic targets.
+- Equivalent weapons follow the same damage rules for the player and AI.
+
+The resulting combat model is intentionally dangerous. A single
+successful firearm hit can incapacitate or kill an unprotected human.
+
+The ability to detect a threat, avoid exposure, use cover, select
+appropriate equipment, and initiate combat under favorable conditions
+is therefore fundamental to survival.
