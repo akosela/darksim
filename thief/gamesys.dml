@@ -11,6 +11,12 @@ ObjProp -3995 "MAX_HP" = 6
 ObjProp -3996 "HitPoints" = 6
 ObjProp -3996 "MAX_HP" = 6
 
+// Disable the backstab damage bonus.
+TagBlock "DARKCOMBAT"
+{
+    "backstab bonus" 0
+}
+
 +ObjProp -2547 "FrobInfo"
 {
     "World Action" Move
